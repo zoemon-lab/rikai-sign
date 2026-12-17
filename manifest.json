@@ -1,0 +1,27 @@
+{
+  "name": "リカイサイン｜理解度の座席表",
+  "short_name": "リカイサイン",
+  "description": "机間指導しながら、座席表の生徒を押すたびに ○→△→× と記録。1時間に何回でも確認でき、いま×の子・続けて△×の子が一目でわかります。「全員○にしてから×だけ押す」もでき、記録は一人ひとりの推移としても見られます。",
+  "id": "/rikai-sign/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#15803d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
